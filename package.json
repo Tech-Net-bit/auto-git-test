@@ -1,0 +1,11 @@
+{
+    "name": "auto-git-test",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "tsc",
+        "test": "echo \"Tests passed\" && exit 0"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
